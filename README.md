@@ -2,7 +2,7 @@
 ST10521166 SEABELA ORATILE
 WEDE5020
 ## Project Overview
-Luxury Furniture is a modern furniture retailer established in 1979 by Miss Oratile Clementine Seabela the main goal was to change the look of homeowners, property developers and interior designers. It provides high-quality, stylish, and affordable home and office furniture. The company offers a wide selection of products, including sofas, dining sets, bedroom furniture, office desks, wardrobes, coffee tables, and decorative accessories. Luxury Furniture aims to combine elegance, durability, and comfort to help customers create beautiful living and working spaces. 
+Luxury Furniture is a contemporary furniture store founded in 1979 by Miss Oratile Clementine Seabela, with the primary aim of transforming the appearance of homes for homeowners, property developers, and interior designers. It offers high-quality, stylish, and reasonably priced furniture for both home and office settings. The company features an expensive range of products, including sofas, dining sets, bedroom furniture, office desks, wardrobes, coffee tables, and decorative accessories. Luxury Furniture strives to blend elegance, durability, and comfort to assist customers in crafting exquisite living and working environments.
 ## Website Goals and Objectives
 The website aims to:
 
