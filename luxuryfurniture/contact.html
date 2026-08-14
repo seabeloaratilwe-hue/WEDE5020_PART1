@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Luxury Furniture | Contact </title>
+    <style>
+        h1{
+            text-align: center;
+        }
+        form{
+            max-width: 400px;
+            margin: 20px auto;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+        }
+
+        label{
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        input , 
+        textarea ,
+        button{
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        
+    </style>
+</head>
+<body style="background-color:lightgray;">
+    <header>
+         <!--Company Logo-->
+        <img src="_images/logo.png" alt="Luxury Furniture">
+        <main>
+            <nav>
+                 <!--Navigation Menu-->
+                <ul>
+                    <li><a href="index.html">index</a></li>
+                    <li><a href="about us.html">about us</a></li>
+                    <li><a href="services.html">services</a></li>
+                    <li><a href="enquiries.html">enquiries</a></li>
+                    <li><a href="contact.html">contact</a></li>
+                </ul>
+            </nav>
+            <!--Contact Details-->
+            <h1> Contact Form</h1>
+           <form action="/submit" method = "post">
+            <label for="name">Name :</label>
+            <input type="text" id = "name" name = "name" required/>
+
+            <label for="email">Email : </label>
+            <input type="email"id = "email" name = "email" required>
+
+            <label for="message">Message</label>
+            <textarea id ="message" name = "message" rows = "4" required></textarea>
+
+            <button type = "submit "> Send Message</button>
+            
+           </form>
+           
+        </main>
+    </header>
+    <footer>
+        
+    </footer>
+    
+</body>
+</html>
